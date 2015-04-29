@@ -16,8 +16,11 @@ https://github.com/projecthydra/sufia/blob/master/app/assets/javascripts/sufia/e
  * local_authority_id
  * label
  * uri
+* There's also a domain_terms table and a junction table linking the two; TODO: how is domain terms used?
+ * model
+ * term
 
-They're registered in the model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/concerns/sufia/generic_file/metadata.rb#L87
+Metadata fields are registered to the authorities in the model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/concerns/sufia/generic_file/metadata.rb#L87
 
 questions about the local authority model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/local_authority.rb
 * what does register_rdf do?
