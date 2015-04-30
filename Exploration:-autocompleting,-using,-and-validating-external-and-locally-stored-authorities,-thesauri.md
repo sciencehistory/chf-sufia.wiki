@@ -10,7 +10,7 @@ https://github.com/projecthydra/sufia/blob/master/app/assets/javascripts/sufia/e
  * 21: a note that geonames is externally hosted. This is why it works out of the box.
  * 52: subject, language are configured to autocomplete.
     * Use the LocalAuthority harvest methods to populate the database. See https://github.com/psu-stewardship/scholarsphere/blob/master/lib/tasks/scholarsphere.rake#L137
-* TODO: Where is the ID assigned, exactly?
+* CSS ID assigned at https://github.com/projecthydra/hydra-editor/blob/1b9673b11ff47f7f9c7916aa23272c88b5cf218b/app/inputs/multi_value_input.rb#L74
 
 ### Local authorities
 See also [Hector's writeup](https://github.com/projecthydra/sufia/wiki/Domain-Terms-tables)!
