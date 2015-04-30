@@ -38,9 +38,9 @@ $ cd /tmp
 $ wget http://www.lexvo.org/resources/lexvo_2013-02-09.rdf.gz
 $ gunzip lexvo_2013-02-09.rdf.gz
 $ rails c
->      vocabs = ["/tmp/lexvo_2013-02-09.rdf"]
-      LocalAuthority.harvest_rdf(cmd.to_s.split(":").last, vocabs,
-                                 format: 'rdfxml',
-                                 predicate: RDF::URI("http://www.w3.org/2008/05/skos#prefLabel"))
+> vocabs = ["/tmp/lexvo_2013-02-09.rdf"]
+> LocalAuthority.harvest_rdf('lexvo_languages', vocabs, format:'rdfxml', predicate: RDF::URI("http://www.w3.org/2008/05/skos#prefLabel"))
 ```
+I used the task names from scholarsphere's rake tasks as the first argument to harvest_rdf. Not sure how arbitrary this value can be.
+
 ## Questioning Authority Implementation
