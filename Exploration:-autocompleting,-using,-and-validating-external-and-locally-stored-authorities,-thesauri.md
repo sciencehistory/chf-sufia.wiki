@@ -16,11 +16,13 @@ https://github.com/projecthydra/sufia/blob/master/app/assets/javascripts/sufia/e
 See also [Hector's writeup](https://github.com/projecthydra/sufia/wiki/Domain-Terms-tables)!
 
 * They're stored in a local_authorities database table with columns:
+ * id
+ * name
+* Actual entries are in local_authorities_entries (except subjects, which has its own table) with columns
  * local_authority_id
- * label (e.g.'LCSH')
+ * label
  * uri
-* Actual entries are in local_authorities_entries (except subjects, which has its own table) with essentially the same fields
-* There's also a domain_terms table and a junction table linking the two
+* There's also a domain_terms table and a junction table linking it to local_authorities
  * model (e.g. 'generic_file')
  * term (e.g. 'language', 'resource_type', 'subject')
 
@@ -30,4 +32,15 @@ local authority model https://github.com/projecthydra/sufia/blob/master/sufia-mo
 
 Note, the subjects table is never actually populated. See this [mysteriously closed issue 322](https://github.com/projecthydra/sufia/issues/322).
 
+### Try it
+```
+$ cd /tmp
+$ wget http://www.lexvo.org/resources/lexvo_2013-02-09.rdf.gz
+$ gunzip lexvo_2013-02-09.rdf.gz
+$ rails c
+>      vocabs = ["/tmp/lexvo_2013-02-09.rdf"]
+      LocalAuthority.harvest_rdf(cmd.to_s.split(":").last, vocabs,
+                                 format: 'rdfxml',
+                                 predicate: RDF::URI("http://www.w3.org/2008/05/skos#prefLabel"))
+```
 ## Questioning Authority Implementation
