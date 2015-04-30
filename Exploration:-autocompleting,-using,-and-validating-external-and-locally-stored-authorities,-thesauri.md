@@ -28,4 +28,6 @@ Metadata fields are registered to the authorities in the model https://github.co
 
 local authority model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/local_authority.rb
 
+Note, the subjects table is never actually populated. See this [mysteriously closed issue 322](https://github.com/projecthydra/sufia/issues/322).
+
 ## Questioning Authority Implementation
