@@ -7,8 +7,8 @@ https://github.com/projecthydra/sufia/blob/master/app/assets/javascripts/sufia/e
 * notable lines: 
  * 6:  source is a locally-hosted json endpoint authorities/generic_files/
     * [controller for that endpoint](https://github.com/projecthydra/sufia/blob/7eaeef5e197b14b401e01fc52d55b1125a787f94/app/controllers/authorities_controller.rb) is straightforward 
- * 21: a note that geonames is externally hosted. Is that why it works out of the box? There must be another way of populating authority data.
- * 52: subject, language are configured to autocomplete. This doesn't happen out-of-the-box so what needs to be done?
+ * 21: a note that geonames is externally hosted. This is why it works out of the box.
+ * 52: subject, language are configured to autocomplete.
     * Use the LocalAuthority harvest methods to populate the database. See https://github.com/psu-stewardship/scholarsphere/blob/master/lib/tasks/scholarsphere.rake#L137
 
 
