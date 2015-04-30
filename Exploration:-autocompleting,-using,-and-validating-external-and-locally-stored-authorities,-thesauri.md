@@ -13,18 +13,19 @@ https://github.com/projecthydra/sufia/blob/master/app/assets/javascripts/sufia/e
 
 
 ### Local authorities
-* They're stored in a database table with columns:
+See also [Hector's writeup](https://github.com/projecthydra/sufia/wiki/Domain-Terms-tables)!
+
+* They're stored in a local_authorities database table with columns:
  * local_authority_id
- * label
+ * label (e.g.'LCSH')
  * uri
-* There's also a domain_terms table and a junction table linking the two; TODO: how is domain terms used?
- * model
- * term
+* Actual entries are in local_authorities_entries (except subjects, which has its own table) with essentially the same fields
+* There's also a domain_terms table and a junction table linking the two
+ * model (e.g. 'generic_file')
+ * term (e.g. 'language', 'resource_type', 'subject')
 
 Metadata fields are registered to the authorities in the model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/concerns/sufia/generic_file/metadata.rb#L87
 
 local authority model https://github.com/projecthydra/sufia/blob/master/sufia-models/app/models/local_authority.rb
-
-
 
 ## Questioning Authority Implementation
