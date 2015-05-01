@@ -44,3 +44,8 @@ $ rails c
 I used the task names from scholarsphere's rake tasks as the first argument to harvest_rdf. Not sure how arbitrary this value can be.
 
 ## Questioning Authority Implementation
+https://github.com/projecthydra-labs/questioning_authority
+
+
+
+* [relevant hydra-tech thread](https://groups.google.com/forum/#!searchin/hydra-tech/questioning_authority%7Csort:date/hydra-tech/mdA6qZEKr-U/tcn8BqS--JcJ)
