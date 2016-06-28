@@ -15,8 +15,10 @@ Steps
  * bundle install
 * remove unused config options in `config/intializers/sufia.rb`
  * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
+ * queue (https://github.com/projecthydra/sufia/commit/350794743bfec2f56d25d60fdd759ac709fedd85)
  * comment out some that have been moved -- TODO check later so you can make sure you don't lose changes:
   * cc_licenses and resource_types both moved to authorities in curation concerns https://github.com/projecthydra/curation_concerns/tree/master/lib/generators/curation_concerns/templates/config/authorities
+  * from_email
 
 
 
