@@ -13,6 +13,10 @@ Steps
  * add gem 'resque-pool'
  * general clean-up
  * bundle install
+* remove unused config options in `config/intializers/sufia.rb`
+ * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
+ * comment out some that have been moved -- TODO check later so you can make sure you don't lose changes:
+  * cc_licenses and resource_types both moved to authorities in curation concerns https://github.com/projecthydra/curation_concerns/tree/master/lib/generators/curation_concerns/templates/config/authorities
 
 
 
@@ -26,8 +30,9 @@ Steps
 (it looks like I'm doing things in a slightly different order.)
 
 * app/models
+  * You can name your primary work type anything you want; see https://github.com/projecthydra/sufia/commit/9dca45ca9c4343996e1361755aa71f9edfe3f097 - here we will use GenericWork
   * basically, just make these look like .internal_test_app in Sufia
-  * rename your GenericFile class to FileSet
+  * rename your GenericFile class to GenericWork
 * bundle exec rails g curation_concerns:work GenericWork
   * this will fail on `config/initializers/curation_concerns.rb` see projecthydra/sufia#1818
   * copy from Sufia's .internal_test_app as needed
@@ -79,7 +84,6 @@ Steps
 * copy new initializers such as `simple_form` and `simple_form_bootstrap`
 * convert any existing indexers to use class attributes on your models
 * update `config/intializers/mime_types.rb`
-* remove unused config options in `config/intializers/sufia.rb` as well as merge options form curation_concerns.rb config
-
+* merge options from curation_concerns.rb config into `config/initializers/sufia.rb`
 
 
