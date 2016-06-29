@@ -2,10 +2,11 @@ Resources
 * https://github.com/psu-stewardship/scholarsphere/wiki/Migration-to-PCDM
 * https://github.com/projecthydra/sufia/issues/1751
 
-Steps
+Steps (upgrading on a new box)
 * Built a box using the ansible scripts, omitting the last role (app-config). Don't bother starting apache.
 * Check out our repo.
 * change resque-pool init script to point to the location of our repo.
+* build the test db by running `$ rake db:migrate`
 * run tests.
 * upgrade rails to at least 4.2.4
 * update gemfile:
