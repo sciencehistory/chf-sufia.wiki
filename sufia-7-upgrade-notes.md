@@ -6,6 +6,8 @@ Steps
 * Built a box using the ansible scripts, omitting the last role (app-config). Don't bother starting apache.
 * Check out our repo.
 * change resque-pool init script to point to the location of our repo.
+* run tests.
+* upgrade rails to at least 4.2.4
 * update gemfile:
  * sufia master
  * use kaminari_route_prefix instead of jcoyne's fork of Kaminari
