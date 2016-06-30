@@ -7,7 +7,11 @@ Steps (upgrading on a new box)
 * Check out our repo.
 * # do later? # change resque-pool init script to point to the location of our repo.
 * bundle install
+* add cbeer/solr_wrapper and cbeer/fcrepo_wrapper to app for testing.
+ * reference: the sufia generator does this now: https://github.com/projecthydra-labs/lerna/commit/3067af85de261574fd12498152483fec86105e66
+ * `$ cp -r ~/src/sufia/.internal_test_app/solr .`
 * set up test core on solr5
+
  * use solr_wrapper and fcrepo_wrapper?
  * try to keep doing it with the installed solr and fedora?
 * run tests.
@@ -30,7 +34,7 @@ Steps (upgrading on a new box)
 
 
 
-
+TODO: implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 
 
 
