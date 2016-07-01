@@ -20,7 +20,7 @@ Steps (upgrading on a new box)
  * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
  * queue (https://github.com/projecthydra/sufia/commit/350794743bfec2f56d25d60fdd759ac709fedd85)
  * cc_licenses and resource_types both moved to authorities in curation concerns. You need to move if you have overridden these. note that if you're using non-schema.org URIs for resource types, you can put those in the id: field of the authority config file. 
- * TODO: from_email # where to put this??
+ * from_email # contact form now uses the user-provided email address as the from address.
  * note you can put curation_concerns overrides in sufia.rb since they get merged.
 
 
