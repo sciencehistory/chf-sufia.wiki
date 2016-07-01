@@ -3,17 +3,10 @@ Resources
 * https://github.com/projecthydra/sufia/issues/1751
 
 Steps (upgrading on a new box)
-* Built a box using the ansible scripts, omitting the last role (app-config). Don't bother starting apache.
+* Build box using our ansible scripts, omitting the last role (app-config). Don't bother starting apache.
 * Check out our repo.
-* # do later? # change resque-pool init script to point to the location of our repo.
+* # TODO change resque-pool init script to point to the location of our repo.
 * bundle install
-* add cbeer/solr_wrapper and cbeer/fcrepo_wrapper to app for testing.
- * reference: the sufia generator does this now: https://github.com/projecthydra-labs/lerna/commit/3067af85de261574fd12498152483fec86105e66
- * `$ cp -r ~/src/sufia/.internal_test_app/solr .`
-* set up test core on solr5
-
- * use solr_wrapper and fcrepo_wrapper?
- * try to keep doing it with the installed solr and fedora?
 * run tests.
 * upgrade rails to at least 4.2.4
 * update gemfile:
@@ -22,19 +15,17 @@ Steps (upgrading on a new box)
  * remove any pinned versions of Hydra-based gems
  * add gem 'resque-pool'
  * general clean-up
- * bundle install
+ * bundle update
 * remove unused config options in `config/intializers/sufia.rb`
  * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
  * queue (https://github.com/projecthydra/sufia/commit/350794743bfec2f56d25d60fdd759ac709fedd85)
  * comment out some that have been moved -- TODO check later so you can make sure you don't lose changes:
-  * cc_licenses and resource_types both moved to authorities in curation concerns https://github.com/projecthydra/curation_concerns/tree/master/lib/generators/curation_concerns/templates/config/authorities
-  * from_email
+  * cc_licenses and resource_types both moved to authorities in curation concerns (https://github.com/projecthydra/curation_concerns/tree/master/lib/generators/curation_concerns/templates/config/authorities)
+ * from_email
+ * note you can put curation_concerns overrides in sufia.rb since they get merged.
 
 
-
-
-
-TODO: implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
+TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 
 
 
