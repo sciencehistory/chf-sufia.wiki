@@ -42,7 +42,8 @@ TODO: what are the implications of "NOTE: derivatives are served from the filesy
   * You can name your primary work type anything you want; see https://github.com/projecthydra/sufia/commit/9dca45ca9c4343996e1361755aa71f9edfe3f097 - here we will use GenericWork
   * basically, just make these look like .internal_test_app in Sufia
   * rename your GenericFile class to GenericWork
-* bundle exec rails g curation_concerns:work GenericWork
+* bundle exec rails g sufia:work GenericWork
+  * wraps curation_concerns:work, adds additional stuff.
   * this will fail on `config/initializers/curation_concerns.rb` see projecthydra/sufia#1818
   * copy from Sufia's .internal_test_app as needed
 * bundle exec rails g sufia:upgrade700
