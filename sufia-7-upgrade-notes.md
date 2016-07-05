@@ -19,9 +19,16 @@ Steps (upgrading on a new box)
 * remove unused config options in `config/intializers/sufia.rb`
  * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
  * queue (https://github.com/projecthydra/sufia/commit/350794743bfec2f56d25d60fdd759ac709fedd85)
- * cc_licenses and resource_types both moved to authorities in curation concerns. You need to move if you have overridden these. note that if you're using non-schema.org URIs for resource types, you can put those in the id: field of the authority config file. 
+ * cc_licenses and resource_types both moved to authorities in curation concerns. You need to move them to config/authorities/ if you have overridden these (the files will be created for you when you install curation_concerns. note that if you're using non-schema.org URIs for resource types, you can put those in the id: field of the authority config file. 
  * from_email # contact form now uses the user-provided email address as the from address.
  * note you can put curation_concerns overrides in sufia.rb since they get merged.
+* Hey, there was a blacklight upgrade (5 to 6) in there. If you notice a complaint about `blacklight_for` in config/routes.rb here is the documentation on that upgrade. https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0
+* bundle exec rails g curation_concerns:install
+  * there are route-creation errors; see projecthydra/sufia#1818
+  * culling will be necessary
+   * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
+
+
 
 
 TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
@@ -38,8 +45,6 @@ TODO: what are the implications of "NOTE: derivatives are served from the filesy
 * bundle exec rails g curation_concerns:work GenericWork
   * this will fail on `config/initializers/curation_concerns.rb` see projecthydra/sufia#1818
   * copy from Sufia's .internal_test_app as needed
-* bundle exec rails g curation_concerns:install
-  * this may do this the same as above
 * bundle exec rails g sufia:upgrade700
   * keep new files
   * note new migration files
