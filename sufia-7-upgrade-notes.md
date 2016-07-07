@@ -8,7 +8,7 @@ Steps (upgrading on a new box)
 * # TODO change resque-pool init script to point to the location of our repo.
 * bundle install
 * run tests.
-* upgrade rails to at least 4.2.4
+* upgrade rails to at least 4.2.6
 * update gemfile:
  * sufia master
  * use kaminari_route_prefix instead of jcoyne's fork of Kaminari
@@ -24,11 +24,17 @@ Steps (upgrading on a new box)
  * note you can put curation_concerns overrides in sufia.rb since they get merged.
 * Hey, there was a blacklight upgrade (5 to 6) in there. If you notice a complaint about `blacklight_for` in config/routes.rb here is the documentation on that upgrade. https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0
 * bundle exec rails g curation_concerns:install
-  * there are route-creation errors; see projecthydra/sufia#1818
+  * or sufia:install??
+  * either way you'll get route-creation errors; see projecthydra/sufia#1818
+   * this is a problem? the generators aren't finishing?
+   * some of them go away if you delete the devise route from config/routes.rb before running but then you get double curation concerns for some reason. trying this new to see what happens. Theory: you have to actually *delete* the devise route you cannot just comment it out. Yay this works
+   * delete from config/routes.rb before addressing `Overwrite /home/ubuntu/chf-sufia/config/locales/blacklight.en.yml?`
+    * duplicate root
+    * duplicate blacklight routes
+   * Okay before you start the install generator delete all devise routes, blacklight routes, and root routes. You'll be left just with whatever you have added personally to the routes config.
   * culling will be necessary
    * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
-
-
+   * when unsure, compare with sufia's .internal_test_app
 
 
 TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
