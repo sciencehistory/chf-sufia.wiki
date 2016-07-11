@@ -19,23 +19,17 @@ Steps (upgrading on a new box)
 * remove unused config options in `config/intializers/sufia.rb`
  * fits_to_desc_mapping (https://github.com/projecthydra/sufia/commit/18ff1012604d6fc8e52fe0a70bae1de2067b300e)
  * queue (https://github.com/projecthydra/sufia/commit/350794743bfec2f56d25d60fdd759ac709fedd85)
- * cc_licenses and resource_types both moved to authorities in curation concerns. You need to move them to config/authorities/ if you have overridden these (the files will be created for you when you install curation_concerns. note that if you're using non-schema.org URIs for resource types, you can put those in the id: field of the authority config file. 
+ * cc_licenses and resource_types both moved to authorities in curation concerns. You need to move them to config/authorities/ if you have overridden these (the files will be created for you when you install curation_concerns. note that if you're using non-schema.org URIs for resource types, you can put those in the id: field of the authority config file.
  * from_email # contact form now uses the user-provided email address as the from address.
  * note you can put curation_concerns overrides in sufia.rb since they get merged.
 * Hey, there was a blacklight upgrade (5 to 6) in there. If you notice a complaint about `blacklight_for` in config/routes.rb here is the documentation on that upgrade. https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0
-* bundle exec rails g curation_concerns:install
-  * or sufia:install??
-  * either way you'll get route-creation errors; see projecthydra/sufia#1818
-   * this is a problem? the generators aren't finishing?
-   * some of them go away if you delete the devise route from config/routes.rb before running but then you get double curation concerns for some reason. trying this new to see what happens. Theory: you have to actually *delete* the devise route you cannot just comment it out. Yay this works
-   * delete from config/routes.rb before addressing `Overwrite /home/ubuntu/chf-sufia/config/locales/blacklight.en.yml?`
-    * duplicate root
-    * duplicate blacklight routes
-   * Okay before you start the install generator delete all devise routes, blacklight routes, and root routes. You'll be left just with whatever you have added personally to the routes config.
-   * also add an extra line at the end of config/initializers/mime_types.rb
-  * culling will be necessary
-   * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
-   * when unsure, compare with sufia's .internal_test_app
+* To avoid route and config errors in the next step:
+ * Delete all devise routes, blacklight routes, and root routes. You'll be left just with whatever you have added personally to the routes config.
+ * also add a newline at the end of config/initializers/mime_types.rb
+* bundle exec rails g sufia:install
+ * sift through diffs
+  * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
+  * when unsure, compare with sufia's .internal_test_app
 
 
 TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
