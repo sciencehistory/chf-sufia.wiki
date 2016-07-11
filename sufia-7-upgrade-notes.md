@@ -24,14 +24,14 @@ Steps (upgrading on a new box)
  * note you can put curation_concerns overrides in sufia.rb since they get merged.
 * Hey, there was a blacklight upgrade (5 to 6) in there. If you notice a complaint about `blacklight_for` in config/routes.rb here is the documentation on that upgrade. https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0
 * To avoid route and config errors in the next step:
- * Delete all devise routes, blacklight routes, and root routes. You'll be left just with whatever you have added personally to the routes config.
+ * Delete all devise routes, blacklight routes, sufia routes, questioning_authority, hydraeditor, and root routes. You'll be left just with whatever you have added personally to the routes config.
  * also add a newline at the end of config/initializers/mime_types.rb
 * bundle exec rails g sufia:install
  * sift through diffs
   * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
   * when unsure, compare with sufia's .internal_test_app
 
-
+TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
 TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 
 
