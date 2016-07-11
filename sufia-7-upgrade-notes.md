@@ -32,6 +32,7 @@ Steps (upgrading on a new box)
     * duplicate root
     * duplicate blacklight routes
    * Okay before you start the install generator delete all devise routes, blacklight routes, and root routes. You'll be left just with whatever you have added personally to the routes config.
+   * also add an extra line at the end of config/initializers/mime_types.rb
   * culling will be necessary
    * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
    * when unsure, compare with sufia's .internal_test_app
