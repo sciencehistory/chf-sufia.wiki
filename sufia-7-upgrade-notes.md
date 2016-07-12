@@ -30,6 +30,8 @@ Steps (upgrading on a new box)
  * sift through diffs
   * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
   * when unsure, compare with sufia's .internal_test_app. also check your own git blame.
+* bin/rake db:migrate RAILS_ENV=test
+
 
 TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
 TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
