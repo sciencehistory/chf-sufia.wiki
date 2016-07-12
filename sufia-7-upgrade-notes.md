@@ -42,6 +42,7 @@ Steps (upgrading on a new box)
 * TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 * TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
 * TODO change resque-pool init script to point to the location of our repo.
+* TODO check all predicates between versions.
 
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
