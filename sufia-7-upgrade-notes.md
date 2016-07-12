@@ -5,7 +5,6 @@ Resources
 Steps (upgrading on a new box)
 * Build box using our ansible scripts, omitting the last role (app-config). Don't bother starting apache.
 * Check out our repo.
-* # TODO change resque-pool init script to point to the location of our repo.
 * bundle install
 * run tests.
 * upgrade rails to at least 4.2.6
@@ -27,16 +26,22 @@ Steps (upgrading on a new box)
  * Delete all devise routes, blacklight routes, sufia routes, questioning_authority, hydraeditor, and root routes. You'll be left just with whatever you have added personally to the routes config.
  * also add a newline at the end of config/initializers/mime_types.rb
 * bundle exec rails g sufia:install
+ * this also runs sufia:upgrade700 generator
  * sift through diffs
   * personally i deleted all the solr_wrapper stuff since that's not part of my dev setup.
   * when unsure, compare with sufia's .internal_test_app. also check your own git blame.
 * bin/rake db:migrate RAILS_ENV=test
+* bundle exec rails g sufia:work GenericWork
+ * or name it anything else you want.
+ * wraps curation_concerns:work, adds additional stuff.
+* migrate GenericFile stuff to GenericWork locations
+ * models
+ * controllers
 
-
-TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
-TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
-TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
-
+* TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
+* TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
+* TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
+* TODO change resque-pool init script to point to the location of our repo.
 
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
@@ -45,14 +50,6 @@ TODO: check config/locales/en.yml vs config/locales/sufia.en.yml
   * You can name your primary work type anything you want; see https://github.com/projecthydra/sufia/commit/9dca45ca9c4343996e1361755aa71f9edfe3f097 - here we will use GenericWork
   * basically, just make these look like .internal_test_app in Sufia
   * rename your GenericFile class to GenericWork
-* bundle exec rails g sufia:work GenericWork
-  * wraps curation_concerns:work, adds additional stuff.
-  * this will fail on `config/initializers/curation_concerns.rb` see projecthydra/sufia#1818
-  * copy from Sufia's .internal_test_app as needed
-* bundle exec rails g sufia:upgrade700
-  * keep new files
-  * note new migration files
-  * discard any changes previously applied
 * app/controllers
   * move your GenericFilesController and tests to CurationConcerns::GenericWorksController
   * new location is app/controllers/curation_concerns/generic_works_controller.rb (generated previously)
