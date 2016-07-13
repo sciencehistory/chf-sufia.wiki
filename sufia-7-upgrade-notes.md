@@ -45,6 +45,7 @@ Steps (upgrading on a new box)
 * TODO change resque-pool init script to point to the location of our repo.
 * TODO check all predicates between versions.
 * TODO: move predicates out of config files? DRY vs. legibility
+* TODO: pull out metadata from model, replace provided fields.
 
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
