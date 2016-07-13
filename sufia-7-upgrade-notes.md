@@ -44,6 +44,7 @@ Steps (upgrading on a new box)
 * TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
 * TODO change resque-pool init script to point to the location of our repo.
 * TODO check all predicates between versions.
+* TODO: move predicates out of config files? DRY vs. legibility
 
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
