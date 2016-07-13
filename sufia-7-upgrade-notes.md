@@ -38,6 +38,7 @@ Steps (upgrading on a new box)
  * models
  * controllers
 
+* TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
 * TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
 * TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 * TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
