@@ -46,6 +46,8 @@ Steps (upgrading on a new box)
 * TODO check all predicates between versions.
 * TODO: move predicates out of config files? DRY vs. legibility
 * TODO: pull out metadata from model, replace provided fields.
+* TODO: make rights single-valued again. https://github.com/chemheritage/chf-sufia/blame/sufia6/app/views/records/edit_fields/_rights.html.erb
+* TODO: increase size of rights box again: https://github.com/chemheritage/chf-sufia/blob/sufia6/app/views/records/edit_fields/_resource_type.html.erb
 
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
