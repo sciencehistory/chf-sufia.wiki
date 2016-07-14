@@ -37,6 +37,14 @@ Steps (upgrading on a new box)
 * migrate GenericFile stuff to GenericWork locations
  * models
  * controllers
+  * note: projecthydra/sufia#1829 https://github.com/projecthydra/sufia/issues/1829
+ * specs
+ * this basically kicks off the process of moving all the code around as you run tests.
+* related files
+  * if you were using them, you'll need to roll your own now
+  * these were formally files uploaded in the same Batch (had the same batch_id)
+  * removed in Sufia 7
+
 
 * TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
 * TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
@@ -52,19 +60,7 @@ Steps (upgrading on a new box)
 # copy/paste from PSU
 (it looks like I'm doing things in a slightly different order.)
 
-* app/models
-  * You can name your primary work type anything you want; see https://github.com/projecthydra/sufia/commit/9dca45ca9c4343996e1361755aa71f9edfe3f097 - here we will use GenericWork
-  * basically, just make these look like .internal_test_app in Sufia
-  * rename your GenericFile class to GenericWork
-* app/controllers
-  * move your GenericFilesController and tests to CurationConcerns::GenericWorksController
-  * new location is app/controllers/curation_concerns/generic_works_controller.rb (generated previously)
-  * note: projecthydra/sufia#1829
-  * removed homepage controller
-* related files
-  * if you were using them, you'll need to roll your own now
-  * these were formally files uploaded in the same Batch
-  * removed in Sufia 7
+
 * app/jobs
   * convert existing jobs to use Active::Job
   * update jobs inheriting from ContentEventJob and EventJob
@@ -91,13 +87,7 @@ Steps (upgrading on a new box)
   * application require a a `SufiaHelper`
 
 * add `require 'resque/server' to config/routes.rb
-* run simple_form generator
-* run backlight gallery generator
 * nuke all CSS and replace with .internal_test_app defaults
 * remove any config/initializer/*secret* files use only config/secrets.yml
-* copy new initializers such as `simple_form` and `simple_form_bootstrap`
 * convert any existing indexers to use class attributes on your models
-* update `config/intializers/mime_types.rb`
-* merge options from curation_concerns.rb config into `config/initializers/sufia.rb`
-
 
