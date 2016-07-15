@@ -1,6 +1,10 @@
 Resources
-* https://github.com/psu-stewardship/scholarsphere/wiki/Migration-to-PCDM
-* https://github.com/projecthydra/sufia/issues/1751
+* code migration
+ * https://github.com/psu-stewardship/scholarsphere/wiki/Migration-to-PCDM
+ * https://github.com/projecthydra/sufia/issues/1751
+* data migration
+ * https://github.com/projecthydra/sufia/issues/997
+ * https://github.com/projecthydra/sufia/wiki/Sufia-6-to-Sufia-7-Migration
 
 Steps (upgrading on a new box)
 * Build box using our ansible scripts, omitting the last role (app-config). Don't bother starting apache.
