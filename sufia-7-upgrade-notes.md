@@ -5,6 +5,11 @@ Resources
 * data migration
  * https://github.com/projecthydra/sufia/issues/997
  * https://github.com/projecthydra/sufia/wiki/Sufia-6-to-Sufia-7-Migration
+* codebases
+ * https://github.com/aic-collections/aicdams-lakeshore
+ * https://github.com/projecthydra-labs/lerna
+* wiki pages
+ * https://github.com/projecthydra/sufia/wiki/Customizing-Metadata
 
 Steps (upgrading on a new box)
 * Build box using our ansible scripts, omitting the last role (app-config). Don't bother starting apache.
