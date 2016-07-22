@@ -49,6 +49,7 @@ Steps (upgrading on a new box)
   * note: projecthydra/sufia#1829 https://github.com/projecthydra/sufia/issues/1829
  * specs
  * this basically kicks off the process of moving all the code around as you run tests.
+ * If you had anything in app/views/records/show_fields you'll need to migrate that logic to app/renderers. Probably will subclass from CurationConcerns::Rendererers::AttributeRenderer.
 * related files
   * if you were using them, you'll need to roll your own now
   * these were formally files uploaded in the same Batch (had the same batch_id)
