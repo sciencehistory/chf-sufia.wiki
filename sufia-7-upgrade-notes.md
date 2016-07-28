@@ -54,16 +54,16 @@ Steps (upgrading on a new box)
   * if you were using them, you'll need to roll your own now
   * these were formally files uploaded in the same Batch (had the same batch_id)
   * removed in Sufia 7
+* forms
+ * subtle differences in overrides between batch_upload and batch_edit
 
-
+* TODO: refactor the forms
 * TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
 * TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
 * TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
 * TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
 * TODO change resque-pool init script to point to the location of our repo.
 * TODO check all predicates between versions.
-* TODO: move predicates out of config files? DRY vs. legibility
-* TODO: pull out metadata from model, replace provided fields.
 * TODO: make rights single-valued again. https://github.com/chemheritage/chf-sufia/blame/sufia6/app/views/records/edit_fields/_rights.html.erb
 * TODO: increase size of rights box again: https://github.com/chemheritage/chf-sufia/blob/sufia6/app/views/records/edit_fields/_resource_type.html.erb
 
