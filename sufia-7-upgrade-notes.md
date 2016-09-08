@@ -56,6 +56,7 @@ Steps (upgrading on a new box)
   * removed in Sufia 7
 * forms
  * subtle differences in overrides between batch_upload and batch_edit
+* look through everything you overrode locally to delete unneeded stuff and update everything else
 
 * TODO: refactor the forms
 * TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
