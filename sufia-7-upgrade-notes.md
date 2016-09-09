@@ -58,7 +58,6 @@ Steps (upgrading on a new box)
  * subtle differences in overrides between batch_upload and batch_edit
 * look through everything you overrode locally to delete unneeded stuff and update everything else
 
-* TODO: refactor the forms
 * TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
 * TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
 * TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
@@ -70,36 +69,4 @@ Steps (upgrading on a new box)
 * TODO: make sure fields are in the correct order on edit and show pages.
 
 # copy/paste from PSU
-(it looks like I'm doing things in a slightly different order.)
-
-
-* app/jobs
-  * convert existing jobs to use Active::Job
-  * update jobs inheriting from ContentEventJob and EventJob
-* remove all CSS and JS overrides
-  * we're opting to do this as an initial step to see where our application falls within the new UI
-  * planning to add back CSS and JS overrides as needed
-* app/views
-  * stats removed from our dashboard
-  * user profile tab removed
-  * homepage views are now under app/views/sufia
-  * removed the word cloud
-* batch_edit
-  * update to >= 2.0.2
-  * run `rails g hydra_batch_edit:install`
-  * remove require in application.css
-* helpers
-``` ruby
-  include Blacklight::BlacklightHelperBehavior
-  include Blacklight::CatalogHelperBehavior
-  include CurationConcerns::MainAppHelpers
-  include Sufia::BlacklightOverride
-  include Sufia::SufiaHelperBehavior
-``` 
-  * application require a a `SufiaHelper`
-
 * add `require 'resque/server' to config/routes.rb
-* nuke all CSS and replace with .internal_test_app defaults
-* remove any config/initializer/*secret* files use only config/secrets.yml
-* convert any existing indexers to use class attributes on your models
-
