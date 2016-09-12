@@ -57,16 +57,5 @@ Steps (upgrading on a new box)
 * forms
  * subtle differences in overrides between batch_upload and batch_edit
 * look through everything you overrode locally to delete unneeded stuff and update everything else
+* questioning_authority is now included with sufia; configuration may be different if you had installed it locally.
 
-* TODO: what exactly are the differences in data values between s6 genericfile and s7 genericwork
-* TODO: qa stuff is placed in 'authorities'; need to change js files as well as config file location.
-* TODO: what are the implications of "NOTE: derivatives are served from the filesystem in Sufia 7, which is a difference from earlier versions of Sufia."
-* TODO: check config/locales/en.yml vs config/locales/sufia.en.yml 
-* TODO change resque-pool init script to point to the location of our repo.
-* TODO check all predicates between versions.
-* TODO: make rights single-valued again. https://github.com/chemheritage/chf-sufia/blame/sufia6/app/views/records/edit_fields/_rights.html.erb
-* TODO: increase size of rights box again: https://github.com/chemheritage/chf-sufia/blob/sufia6/app/views/records/edit_fields/_resource_type.html.erb
-* TODO: make sure fields are in the correct order on edit and show pages.
-
-# copy/paste from PSU
-* add `require 'resque/server' to config/routes.rb
