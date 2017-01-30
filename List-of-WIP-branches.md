@@ -14,4 +14,5 @@ These feature branches were merged via squashed commits; branches remain in case
 
 # Bookmark branches
 These feature branches are merged but have been shared as links to others or are generally useful as bookmarks.
-* s7up
+* s7up: where work happened in upgrading from sufia 6 to sufia 7, until it was merged into master.
+* sufia6: this is where we were right before migrating from sufia 6 to sufia 7
