@@ -1,0 +1,16 @@
+# WIP branches
+
+* [admin-role](https://github.com/chemheritage/chf-sufia/tree/admin-role): commits containing a rake task that creates an admin user, locking down resque dashboard to admin-only
+  * see also 039ea83 Add user roles (hydra-role-management) 
+  * see also 43bdac9 Define admin role
+  * both reverted in stale branch [no-admin](https://github.com/chemheritage/chf-sufia/commits/no-admin)
+* [date-refactor](https://github.com/chemheritage/chf-sufia/commits/date-refactor): WIP: totally broken start at using hash uris for nested attributes.
+
+# Work complete branches
+These feature branches were merged via squashed commits; branches remain in case the separate commit histories might be useful.
+* sierra
+* [dates](https://github.com/chemheritage/chf-sufia/compare/dates) expanded version of 987f65ae786e38b44312de5e3c45378d5c6ba7fe 
+
+# Bookmark branches
+These feature branches are merged but have been shared as links to others or are generally useful as bookmarks.
+* s7up
