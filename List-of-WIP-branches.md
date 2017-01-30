@@ -5,6 +5,7 @@
   * see also 43bdac9 Define admin role
   * both reverted in stale branch [no-admin](https://github.com/chemheritage/chf-sufia/commits/no-admin)
 * [date-refactor](https://github.com/chemheritage/chf-sufia/commits/date-refactor): WIP: totally broken start at using hash uris for nested attributes.
+* agent branch holds a [commit creating an agent object](https://github.com/chemheritage/chf-sufia/commit/62426407c6a94c694b1ff6584ec0b248fa249d60) to use for maker fields
 
 # Work complete branches
 These feature branches were merged via squashed commits; branches remain in case the separate commit histories might be useful.
