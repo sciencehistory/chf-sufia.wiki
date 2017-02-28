@@ -16,4 +16,5 @@ There are two github orgs; most gems are in the first but a couple are in the se
 * Hydra-derivatives, hydra-file_characterization encapsulate their eponymous tasks.
 * active_fedora-noid mints nice, opaque IDs. Fedora's default IDs are very long and unattractive.
 * hydra vs hydra-head; can never get a handle on the difference between these gems. One is an engine? One just documents versions of other gems that are known-good together? Or something.
-
+* cbeer/solr_wrapper and cbeer/fcrepo_wrapper
+* flipflop is a feature flipper for the admin panel which we haven't activated yet.
