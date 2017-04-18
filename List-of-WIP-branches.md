@@ -3,7 +3,7 @@
 * [admin-role](https://github.com/chemheritage/chf-sufia/tree/admin-role): commits containing a rake task that creates an admin user, locking down resque dashboard to admin-only
   * see also 039ea83 Add user roles (hydra-role-management) 
   * see also 43bdac9 Define admin role
-  * both reverted in stale branch [no-admin](https://github.com/chemheritage/chf-sufia/commits/no-admin)
+  * I started to revert these two commits but never merged that branch ([no-admin](https://github.com/chemheritage/chf-sufia/commits/no-admin))
 * [date-refactor](https://github.com/chemheritage/chf-sufia/commits/date-refactor): WIP: totally broken start at using hash uris for nested attributes.
 * agent branch holds a [commit creating an agent object](https://github.com/chemheritage/chf-sufia/commit/62426407c6a94c694b1ff6584ec0b248fa249d60) to use for maker fields
 * sse-debug: a commit bringing in better-errors gem
