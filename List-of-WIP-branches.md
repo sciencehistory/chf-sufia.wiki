@@ -1,7 +1,7 @@
 # WIP branches
 
 * [admin-role](https://github.com/chemheritage/chf-sufia/tree/admin-role): commits containing a rake task that creates an admin user, locking down resque dashboard to admin-only
-  * see also previous in master:
+  * see also related / previous work live in master:
     * 039ea83 Add user roles (hydra-role-management) 
     * 43bdac9 Define admin role
     * I started to revert these two commits but never merged that branch ([no-admin](https://github.com/chemheritage/chf-sufia/commits/no-admin))
