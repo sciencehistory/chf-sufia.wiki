@@ -1,5 +1,6 @@
 To do:
-- install marmotta
+- (install marmotta)
+ - optional? LDF provides a jetty wrapper for use in development.
 - create new hyrax app
 - set up ldf
  - https://github.com/ActiveTriples/linked-data-fragments
