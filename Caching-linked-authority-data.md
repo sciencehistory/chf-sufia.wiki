@@ -8,7 +8,10 @@ To do:
   - configure app to not require files
   - verify by running servers, creating a user, uploading a file.
 - set up ldf
-  - https://github.com/ActiveTriples/linked-data-fragments
-  - https://github.com/curationexperts/qa-ldf
+  - read READMEs for both projects
+    - https://github.com/curationexperts/qa-ldf
+    - https://github.com/ActiveTriples/linked-data-fragments
+  - follow README for qa-ldf (note it includes instructions to add ActiveTriples/linked-data-fragments to your gemfile, as well)
+  - bundle update (bundle install failed to resolve but update worked fine)
 - set up autocomplete fields
   - https://github.com/samvera/hyrax/wiki/Autocomplete-in-Hyrax
