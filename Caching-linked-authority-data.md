@@ -1,10 +1,8 @@
-To do:
-- (install marmotta)
-  - optional? LDF provides a jetty wrapper for use in development.
 - create new hyrax app
   - follow readme at https://github.com/samvera/hyrax/tree/v1.0.3
     - generate from template
     - generate a work type
+    - create a default admin set
   - configure app to not require files
   - verify by running servers, creating a user, uploading a file.
 - set up ldf
